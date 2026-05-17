@@ -1,0 +1,11 @@
+# Pliki wykonywalne i binarne (skompilowane)
+*.exe
+*.o
+
+# Pliki z wynikami uruchomienia programu
+*.dat
+
+# Pliki konfiguracyjne środowiska Dev-C++
+*.dev
+*.layout
+Makefile.win
